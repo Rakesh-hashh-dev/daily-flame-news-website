@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Flame News</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #ffffff;
+            color: rgb(0, 0, 0);
+            font-family: "Roboto", sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: hsl(200, 88%, 58%);
+            padding: 10px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 50px;
+            margin-right: 10px;
+            filter: invert(100%);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 18px;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            text-decoration: underline;
+            color: rgb(64, 0, 255);
+        }
+
+        .hero {
+            padding: 60px 30px;
+            background: url('img/news-bg.jpg') center/cover no-repeat;
+            text-shadow: 1px 1px 3px #000;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+        }
+
+        .news-section {
+            padding: 40px 30px;
+            background: #ffffff;
+        }
+
+        .news-article {
+            border-bottom: 1px solid #444;
+            padding: 20px 0;
+        }
+
+        .news-article h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .news-article p {
+            font-size: 18px;
+        }
+
+        footer {
+            background: #ffffff;
+            padding: 20px 30px;
+            text-align: center;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="C:\Users\ASUS\Desktop\27th June IIM\Site" alt="Logo">
+            <span>Daily News</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">World</a></li>
+                <li><a href="#">Politics</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Breaking News: AI Set to Revolutionize News Media</h1>
+        <p>Artificial Intelligence is transforming journalism at a rapid pace. Explore how leading agencies are adapting to this change and what it means for the future of news reporting.</p>
+    </section>
+
+    <section class="news-section">
+        <div class="news-article">
+            <h2>Government Announces No new Petrol vehicles to counter Pollution</h2>
+            <p>The Ministry of Transports has unveiled a new policy to ban sell of new vehicles to counter pollution effective next week.</p>
+        </div>
+
+        <div class="news-article">
+            <h2>AI Dominance on Tech Giant Cypher Techlabs </h2>
+            <p>The AI robot constructed by the tech experts of Tech Giant Cypher Techlabs lost control and destroyed the security system of the office causing huge damages to the company.</p>
+        </div>
+
+        <div class="news-article">
+            <h2>Diamonds found inside ancident cave costing around $3.4m in Chiplima</h2>
+            <p>Unpurified Diamonds were found in chiplima worth $3.4m in chiplima causing chaos locally. People ran to take away diamonds to the site.</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Copyright. All rights reserved.
+    </footer>
+</body>
+
+</html>
