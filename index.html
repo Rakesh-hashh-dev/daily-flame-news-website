@@ -61,6 +61,12 @@
             color: rgb(64, 0, 255);
         }
 
+        nav ul li a:focus-visible {
+            outline: 2px solid rgb(64, 0, 255);
+            outline-offset: 4px;
+            border-radius: 2px;
+        }
+
         .hero {
             padding: 60px 30px;
             background: url('img/news-bg.jpg') center/cover no-repeat;
@@ -100,7 +106,7 @@
             background: #ffffff;
             padding: 20px 30px;
             text-align: center;
-            color: #aaa;
+            color: #595959;
         }
     </style>
 </head>
@@ -111,9 +117,9 @@
             <img src="C:\Users\ASUS\Desktop\27th June IIM\Site" alt="Logo">
             <span>Daily News</span>
         </div>
-        <nav>
+        <nav aria-label="Main Navigation">
             <ul>
-                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#" class="active" aria-current="page">Home</a></li>
                 <li><a href="#">World</a></li>
                 <li><a href="#">Politics</a></li>
                 <li><a href="#">Tech</a></li>
@@ -122,6 +128,7 @@
         </nav>
     </header>
 
+    <main>
     <section class="hero">
         <h1>Breaking News: AI Dominance on Tech Giant Cypher Techlabs</h1>
         <p>The AI robot constructed by the tech experts of Tech Giant Cypher Techlabs lost control and destroyed the security system of the office causing huge damages to the company. Pleople took away whatever they got in chaos. Someone ran away with the namkeens in the pantry in all those chaos</p>
@@ -143,6 +150,7 @@
             <p>Unpurified Diamonds worth $3.4m were found in chiplima causing chaos locally. People ran to take away diamonds to the site.</p>
         </div>
     </section>
+    </main>
 
     <footer>
         &copy; 2025 Copyright. All rights reserved.
